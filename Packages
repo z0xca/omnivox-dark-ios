@@ -1,0 +1,15 @@
+Package: com.z0xca.omnivoxdark
+Version: 2.1.0
+Architecture: iphoneos-arm64
+Maintainer: z0xca
+Depends: firmware (>= 13.0)
+Filename: debs/omnivoxdark_2.1.0_iphoneos-arm64.deb
+Size: 23964
+MD5sum: ec53286fdb505375e00ab9f6ad1d7990
+SHA1: d60fcf20b2c86dc7f9434786cad7677c16dd2819
+SHA256: 122f89438d5e3957c60c7c0759650970270b3a4c2b666923b27a25b6390a4cfd
+Section: Tweaks
+Description: Always-dark theme for the Omnivox app and other QOL improvements.
+Author: z0xca
+Name: Omnivox Dark
+

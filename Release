@@ -1,0 +1,16 @@
+Origin: Omnivox Dark repo
+Label: Omnivox Dark Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Description: Omnivox Dark vibe coded tweak
+MD5Sum:
+ cecdf883e11e36f297357007b685bb80 488 Packages
+ 04e807fe2efb470f2e5afeb839ef56ca 371 Packages.gz
+SHA1:
+ c4565f486fcd93483eae9d14554643577f6ae418 488 Packages
+ bf1316772bfc1cf383531eea5ab0d3fe92e0b297 371 Packages.gz
+SHA256:
+ aff32e745db8b1bda582681b1f4d56151e977f9231825e79e1962ee0e8d6a25c 488 Packages
+ 5775ad2ba7b76553cfa1c928355cbd379764c51a3afd639367b5d9f44451943e 371 Packages.gz
