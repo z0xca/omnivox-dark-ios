@@ -4,13 +4,14 @@ Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
+Components: main
 Description: Omnivox Dark vibe coded tweak
 MD5Sum:
- 596796625f97318cc2fcc147ef213df7 475 Packages
- 8b2bd78318b04b63df8255c9f49bc0da 364 Packages.gz
+ 821eae610a3d4bbeac1b3c46b1c7010d 475 Packages
+ 4098885d15d06aa1122fd6d829019b13 361 Packages.gz
 SHA1:
- 4b9598af4fe416452b7c1087c9db521ffc2f1861 475 Packages
- 1d61903ec206306e7576b4f4ca00f2150e8cedc3 364 Packages.gz
+ aff00ba9b2a229c76643f3a94bdf70292312d13c 475 Packages
+ c1511b3ea3e8f75a277cd53487080f7a87126f49 361 Packages.gz
 SHA256:
- 157a263711e3ec79fc08742670e23fbf68efea8e0f6deae4564c842d635a408e 475 Packages
- c6c49e3f07b901827a9394e47dc3fd92a3612ab71bb09ae3ab612feb232068f9 364 Packages.gz
+ ff576c470824152c1e36cad1dfceadca160bc0babda3fe1df4ed17f8109ad80c 475 Packages
+ b1555c9f226ad6da32be86bc26db9493bc40cc4bcfaecd6a1f4e16a804558699 361 Packages.gz
